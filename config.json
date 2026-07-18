@@ -1,0 +1,31 @@
+{
+  "siteName": "UF Hoy",
+  "domain": "dolaruf.cl",
+  "lang": "es-CL",
+  "archetype": "dynamic",
+  "description": "Valor UF hoy, UTM, dolar y euro en Chile. Indicadores economicos actualizados con calculadora UF a pesos chilenos en tiempo real.",
+  "themeColor": "#059669",
+  "adsense": {
+    "client": "ca-pub-XXXXXXXXXXXXXXXX",
+    "slots": {
+      "top": "1234567890",
+      "mid": "0987654321",
+      "bottom": "1122334455"
+    }
+  },
+  "analytics": {
+    "ga4": "G-XXXXXXXXXX"
+  },
+  "crossLinks": [
+    { "url": "https://las40horas.cl", "text": "Calcula tu finiquito", "context": "footer" }
+  ],
+  "apis": {
+    "worker": "/api/data",
+    "external": ["mindicador.cl"]
+  },
+  "seo": {
+    "title": "Indicadores Economicos Chile Hoy — UF, UTM, Dolar, Euro | dolaruf.cl",
+    "ogImage": "https://dolaruf.cl/icons/og-image.png",
+    "keywords": ["valor uf hoy", "uf hoy chile", "uf hoy", "utm hoy", "dolar hoy chile", "euro hoy chile", "indicadores economicos chile", "calculadora uf a pesos"]
+  }
+}

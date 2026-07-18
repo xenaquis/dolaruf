@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>Calculadoras Financieras Chile — UF, Dólar, Euro, UTM, Sueldo | dolaruf.cl</title>
+  <meta name="description" content="Calculadoras financieras Chile: UF, dólar, euro y UTM a pesos. Sueldo líquido, boleta de honorarios y simulador hipotecario.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/calculadora">
+  <meta name="keywords" content="calculadoras financieras chile, calculadora uf a pesos, dolar a pesos, euro a pesos, utm a pesos, sueldo liquido, boleta honorarios, cuota hipotecaria">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/calculadora">
+  <meta property="og:title" content="Calculadoras Financieras Chile — Todas en un lugar">
+  <meta property="og:description" content="Convierte UF, dólares, euros y UTM a pesos. Calcula sueldo líquido, boleta y cuota hipotecaria.">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="UF Hoy">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <!-- Datos del indicador: preload paralelo al JS (recorta ~1 RTT del render) -->
+  <link rel="preload" href="/api/data" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Calculadoras Financieras Chile",
+        "url": "https://dolaruf.cl/calculadora",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "es-CL",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CLP" },
+        "featureList": "Calculadora UF a pesos, Dólar a pesos, Euro a pesos, UTM a pesos, Sueldo líquido, Boleta honorarios, Cuota hipotecaria, Poder adquisitivo IPC"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dolaruf.cl/calculadora#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo convertir UF a pesos?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Multiplica la cantidad de UF por el valor UF del día. Por ejemplo, con una UF hipotética de $40.000, convertir 100 UF da: 100 × 40.000 = $4.000.000. Usa nuestra calculadora UF para hacerlo automáticamente con el valor oficial del Banco Central de Chile." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿De dónde vienen los datos?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Todos los indicadores (UF, dólar, euro, UTM, IPC) provienen del Banco Central de Chile a través de la API de mindicador.cl. Se actualizan automáticamente varias veces al día." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Las calculadoras son exactas?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Los valores son referenciales basados en datos oficiales del Banco Central de Chile. Para operaciones financieras formales como créditos o contratos, consulta directamente con tu banco o institución." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuándo usar la calculadora UF en lugar de buscar el valor directamente?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La calculadora UF es útil cuando necesitas convertir un monto específico a pesos o viceversa, por ejemplo al revisar un contrato de arriendo en UF o calcular el capital de un crédito hipotecario. Si solo necesitas saber el valor UF del día, la página de inicio muestra el valor actualizado. Para cálculos con el valor de mañana o pasado mañana, la calculadora UF completa incorpora la proyección diaria." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo convertir pesos a UF con esta calculadora?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí, la calculadora es bidireccional. Puedes ingresar un monto en pesos y obtener su equivalente en UF, o ingresar UF y obtener pesos. Por ejemplo, con una UF hipotética de $40.000, $2.000.000 dividido por $40.000 equivale a 50 UF exactas. Esto es útil para contratos de arriendo, deudas en UF o simulaciones de ahorro." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dolaruf.cl/calculadora#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://dolaruf.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "Calculadora", "item": "https://dolaruf.cl/calculadora" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/comparador-dolar">Dólar barato</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container container--wide">
+    <div class="ad-slot ad-slot--banner" aria-hidden="true">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1234567890" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container container--wide">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> Calculadoras
+      </nav>
+
+      <h1>Calculadoras Financieras Chile</h1>
+      <p style="color:var(--color-text-secondary);margin-bottom:var(--space-6)">Todas las herramientas de conversión y cálculo financiero en un solo lugar. Datos actualizados del Banco Central de Chile.</p>
+
+      <section aria-label="Calculadoras de conversión">
+        <h2>Conversiones de moneda</h2>
+        <div class="panel-grid">
+
+          <!-- UF a Pesos -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">UF &#8596; Pesos</h3>
+            <div class="mini-calc">
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-uf">UF</label>
+                <input type="text" id="hub-uf" inputmode="decimal" placeholder="Ej: 10" autocomplete="off">
+              </div>
+              <div style="text-align:center;color:var(--color-text-secondary);font-size:var(--text-sm);margin:var(--space-1) 0">&#8597;</div>
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-uf-clp">Pesos (CLP)</label>
+                <input type="text" id="hub-uf-clp" inputmode="decimal" placeholder="Ej: 1.000.000" autocomplete="off">
+              </div>
+              <a href="/uf" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:var(--space-2)">Abrir calculadora UF completa &#8594;</a>
+            </div>
+            <p class="panel-unique__sub" id="hub-uf-info">Valor UF: cargando...</p>
+          </div>
+
+          <!-- Dolar a Pesos -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">USD &#8596; Pesos</h3>
+            <div class="mini-calc">
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-usd">D&oacute;lares (USD)</label>
+                <input type="text" id="hub-usd" inputmode="decimal" placeholder="Ej: 100" autocomplete="off">
+              </div>
+              <div style="text-align:center;color:var(--color-text-secondary);font-size:var(--text-sm);margin:var(--space-1) 0">&#8597;</div>
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-usd-clp">Pesos (CLP)</label>
+                <input type="text" id="hub-usd-clp" inputmode="decimal" placeholder="Ej: 100.000" autocomplete="off">
+              </div>
+              <a href="/dolar" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:var(--space-2)">Abrir calculadora dólar completa &#8594;</a>
+            </div>
+            <p class="panel-unique__sub" id="hub-usd-info">Dolar observado: cargando...</p>
+          </div>
+
+          <!-- Euro a Pesos -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">EUR &#8596; Pesos</h3>
+            <div class="mini-calc">
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-eur">Euros (EUR)</label>
+                <input type="text" id="hub-eur" inputmode="decimal" placeholder="Ej: 100" autocomplete="off">
+              </div>
+              <div style="text-align:center;color:var(--color-text-secondary);font-size:var(--text-sm);margin:var(--space-1) 0">&#8597;</div>
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-eur-clp">Pesos (CLP)</label>
+                <input type="text" id="hub-eur-clp" inputmode="decimal" placeholder="Ej: 100.000" autocomplete="off">
+              </div>
+              <a href="/euro" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:var(--space-2)">Abrir calculadora euro completa &#8594;</a>
+            </div>
+            <p class="panel-unique__sub" id="hub-eur-info">Euro: cargando...</p>
+          </div>
+
+          <!-- UTM a Pesos -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">UTM &#8596; Pesos</h3>
+            <div class="mini-calc">
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-utm">UTM</label>
+                <input type="text" id="hub-utm" inputmode="decimal" placeholder="Ej: 3" autocomplete="off">
+              </div>
+              <div style="text-align:center;color:var(--color-text-secondary);font-size:var(--text-sm);margin:var(--space-1) 0">&#8597;</div>
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hub-utm-clp">Pesos (CLP)</label>
+                <input type="text" id="hub-utm-clp" inputmode="decimal" placeholder="Ej: 500.000" autocomplete="off">
+              </div>
+              <a href="/utm" class="btn btn--primary" style="width:100%;justify-content:center;margin-top:var(--space-2)">Abrir calculadora UTM + multas &#8594;</a>
+            </div>
+            <p class="panel-unique__sub" id="hub-utm-info">UTM: cargando...</p>
+          </div>
+
+        </div>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0987654321" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <section aria-label="Calculadoras especializadas">
+        <h2>Herramientas especializadas</h2>
+        <div class="panel-grid">
+
+          <!-- Sueldo Liquido -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">&#128176; Sueldo líquido</h3>
+            <div class="mini-calc" style="flex:1">
+              <p style="font-size:var(--text-sm);color:var(--color-text-secondary);margin:0 0 var(--space-3)">
+                Calcula tu sueldo neto después de AFP (10%), Salud (7%), Cesantía (0,6%) e impuesto a la renta por tramos IUSC.
+              </p>
+              <a href="/sueldo-neto" class="btn btn--primary" style="width:100%;justify-content:center">
+                Calcular sueldo líquido &#8594;
+              </a>
+            </div>
+            <p class="panel-unique__sub">Tramos IUSC 2026 actualizados. Incluye tope imponible.</p>
+          </div>
+
+          <!-- Boleta Honorarios — Calculadora inline -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">&#129534; Boleta de Honorarios 2026</h3>
+            <div class="mini-calc">
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hon-bruto">Monto boleta (bruto)</label>
+                <input type="text" id="hon-bruto" inputmode="decimal" placeholder="Ej: 1.000.000" autocomplete="off">
+              </div>
+              <div style="text-align:center;color:var(--color-text-secondary);font-size:var(--text-sm);margin:var(--space-1) 0">&#8597;</div>
+              <div class="input-group" style="margin-bottom:var(--space-2)">
+                <label for="hon-liquido">Monto a recibir (líquido)</label>
+                <input type="text" id="hon-liquido" inputmode="decimal" placeholder="Ej: 847.500" autocomplete="off">
+              </div>
+              <div id="hon-detalle" style="margin-top:var(--space-2);font-size:var(--text-sm)"></div>
+            </div>
+            <p class="panel-unique__sub">Retención 2026: 15,25% (Ley 21.133, Art. 74 N°2 LIR)</p>
+          </div>
+
+          <!-- Cuota Hipotecaria -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">&#127968; Cuota hipotecaria</h3>
+            <div class="mini-calc" style="flex:1">
+              <p style="font-size:var(--text-sm);color:var(--color-text-secondary);margin:0 0 var(--space-3)">
+                Simula tu cuota mensual en UF y pesos. Elige monto, plazo y tasa. Incluye tasa referencial BCCh actualizada.
+              </p>
+              <a href="/hipotecas" class="btn btn--primary" style="width:100%;justify-content:center">
+                Simular cuota hipotecaria &#8594;
+              </a>
+            </div>
+            <p class="panel-unique__sub">Tasa referencial BCCh. Solo referencial, consulta tu banco.</p>
+          </div>
+
+          <!-- Poder Adquisitivo -->
+          <div class="panel-unique">
+            <h3 class="panel-unique__title">&#128200; Poder adquisitivo (IPC)</h3>
+            <div class="mini-calc" style="flex:1">
+              <p style="font-size:var(--text-sm);color:var(--color-text-secondary);margin:0 0 var(--space-3)">
+                ¿Cuánto valen hoy tus pesos de principio de año? Calcula la erosión real de tu dinero por inflación acumulada.
+              </p>
+              <a href="/ipc" class="btn btn--primary" style="width:100%;justify-content:center">
+                Calcular poder adquisitivo &#8594;
+              </a>
+            </div>
+            <p class="panel-unique__sub">Basado en IPC acumulado del INE.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Cuando usar la calculadora UF -->
+      <section class="section" aria-label="Cuando usar la calculadora UF">
+        <h2>¿Cuándo usar la calculadora UF?</h2>
+        <p>La calculadora UF es indispensable cuando trabajas con contratos, deudas o precios expresados en UF. Al ser una unidad que cambia de valor diariamente, cualquier cálculo manual puede quedar desactualizado al día siguiente. Esta herramienta siempre muestra el valor UF oficial del Banco Central de Chile, actualizado varias veces al día.</p>
+        <p>Los casos de uso más frecuentes son: revisar contratos de arriendo en UF antes de firmar, calcular el capital de un crédito hipotecario, entender cuánto pagas de sueldo mínimo en UF, o convertir el precio de una propiedad a pesos para comparar.</p>
+        <p><strong>Ejemplo 1 — UF a pesos:</strong> Si tu arriendo mensual es de <strong>18 UF</strong> y suponemos una UF de <strong>$40.000</strong> (cifra redonda de ejemplo — el valor real del día está en la calculadora):</p>
+        <ul>
+          <li>18 UF × $40.000 = <strong>$720.000</strong> a pagar este mes</li>
+          <li>El mes siguiente, si la UF sube a $40.100 → 18 × $40.100 = $721.800 (diferencia: $1.800)</li>
+        </ul>
+        <p><strong>Ejemplo 2 — Pesos a UF:</strong> Si tienes <strong>$4.000.000</strong> ahorrados y quieres saber cuántas UF representan (con la misma UF de ejemplo):</p>
+        <ul>
+          <li>$4.000.000 ÷ $40.000 por UF = <strong>100 UF exactas</strong></li>
+          <li>Esto equivale, por ejemplo, a un 2,5% de pie para una propiedad de 4.000 UF</li>
+        </ul>
+      </section>
+
+      <section class="section" id="faq">
+        <h2>Preguntas Frecuentes</h2>
+
+        <details>
+          <summary><h3>¿Cómo convertir UF a pesos?</h3></summary>
+          <p>Multiplica la cantidad de UF por el valor UF del día. Por ejemplo, con una UF
+             hipotética de $40.000, convertir 100 UF da: 100 × 40.000 = $4.000.000. Usa nuestra
+             <a href="/uf">calculadora UF</a> para hacerlo automáticamente con el valor real.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿De dónde vienen los datos?</h3></summary>
+          <p>Todos los indicadores (UF, dólar, euro, UTM, IPC) provienen del Banco Central de Chile
+             a través de la API de <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a>.
+             Se actualizan automáticamente varias veces al día. <a href="/about">Ver metodología →</a></p>
+        </details>
+
+        <details>
+          <summary><h3>¿Las calculadoras son exactas?</h3></summary>
+          <p>Los valores son referenciales basados en datos oficiales del Banco Central de Chile.
+             Para operaciones financieras formales (créditos, contratos, etc.) consulta directamente
+             con tu banco o institución. Las tasas de conversión pueden variar según la entidad.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cuándo usar la calculadora UF en lugar de buscar el valor directamente?</h3></summary>
+          <p>La calculadora UF es útil cuando necesitas convertir un monto específico a pesos o viceversa: por ejemplo, al revisar un contrato de arriendo en UF o calcular el capital de un crédito hipotecario. Si solo necesitas saber el valor UF del día, la <a href="/">página de inicio</a> muestra el valor actualizado. Para cálculos con el valor de mañana o pasado mañana, la <a href="/uf">calculadora UF completa</a> incorpora la proyección diaria.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Puedo convertir pesos a UF con esta calculadora?</h3></summary>
+          <p>Sí, la calculadora es bidireccional. Puedes ingresar un monto en pesos y obtener su equivalente en UF, o ingresar UF y obtener pesos. Por ejemplo, con una UF hipotética de $40.000: <strong>$2.000.000</strong> ÷ $40.000/UF = <strong>50 UF exactas</strong>. Esto es útil para contratos de arriendo, deudas en UF o simulaciones de ahorro en UF.</p>
+        </details>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1122334455" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dólar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/hipotecas">Hipotecas</a></li>
+        <li><a href="/sueldo-neto">Sueldo Líquido</a></li>
+        <li><a href="/boleta">Boleta Honorarios</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/fmt.js"></script>
+  <script defer src="/js/calculadora-page.js"></script>
+
+</body>
+</html>

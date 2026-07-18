@@ -1,0 +1,65 @@
+# Pipeline browser v1.6 (Fase 24) — casas de cambio JS-rendered (moreexchange.cl)
+# Patrón Phase 14: Playwright en runner (CERO deps en el repo), smoke test de
+# challenge Cloudflare como gate (BROW-03), escribe KV casas_browser que el
+# Worker cron fusiona en dolar_casas con gate de frescura desde scraped_at.
+name: Casas browser (Playwright)
+
+on:
+  schedule:
+    # 13,15,17,19 UTC = ~09-15 CLT (hábil) — 4 lecturas/día L-V
+    - cron: '0 13,15,17,19 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: casas-browser
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '20'
+
+      - name: Install Playwright (runner-only, cero deps en el repo)
+        run: |
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw"
+          npm init -y > /dev/null
+          npm i playwright@1 > /dev/null
+          npx playwright install --with-deps chromium
+
+      - name: Scrape (smoke test + Playwright + validación direccional)
+        id: scrape
+        run: |
+          cp scripts/casas-browser/scrape.mjs "$RUNNER_TEMP/pw/"
+          cd "$RUNNER_TEMP/pw"
+          set +e
+          node scrape.mjs
+          code=$?
+          set -e
+          if [ "$code" = "78" ]; then
+            echo "skipped=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::Smoke test falló (challenge/HTTP != 200) — KV intacta"
+            exit 0
+          elif [ "$code" != "0" ]; then
+            exit $code
+          fi
+          echo "skipped=false" >> "$GITHUB_OUTPUT"
+
+      - name: Escribir KV casas_browser
+        if: steps.scrape.outputs.skipped == 'false'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          cd "$RUNNER_TEMP/pw"
+          npx wrangler@4 kv key put casas_browser \
+            --namespace-id 0f9153564be44c07b291c55d8bb05526 \
+            --path casas-browser.json --remote

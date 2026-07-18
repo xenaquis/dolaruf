@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>Simulador Crédito Hipotecario Chile — Cuota en UF y Pesos | dolaruf.cl</title>
+  <meta name="description" content="Simulador de crédito hipotecario en Chile: cuota mensual en UF y pesos, tabla de amortización y cuánto necesitas ganar. Tasa referencial BCCh actualizada.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/hipotecas">
+  <link rel="alternate" hreflang="es-CL" href="https://dolaruf.cl/hipotecas">
+  <link rel="alternate" hreflang="es" href="https://dolaruf.cl/hipotecas">
+  <link rel="alternate" hreflang="x-default" href="https://dolaruf.cl/">
+  <meta name="keywords" content="simulador hipotecario chile, credito hipotecario, cuota hipotecaria, tabla amortizacion, tasa hipotecaria chile, cuanto necesito ganar para un credito">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/hipotecas">
+  <meta property="og:title" content="Simulador Crédito Hipotecario Chile">
+  <meta property="og:description" content="Calcula tu cuota mensual en UF y pesos. Tabla de amortización y cuánto necesitas ganar.">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="UF Hoy">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <!-- Datos del indicador: preload paralelo al JS (recorta ~1 RTT del render) -->
+  <link rel="preload" href="/api/data?key=uf" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Simulador Crédito Hipotecario Chile",
+        "url": "https://dolaruf.cl/hipotecas",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "es-CL",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CLP" },
+        "featureList": "Simulador cuota hipotecaria, tabla amortización, cálculo sueldo necesario"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dolaruf.cl/hipotecas#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuánto es la cuota de un crédito hipotecario de 3.000 UF?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Depende de la tasa y el plazo. Con una tasa de 4,12% anual en UF a 20 años, la cuota mensual sería de aproximadamente 18,4 UF (unos $750.000 a UF de julio de 2026). Usa nuestro simulador para calcular con tus condiciones exactas." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto necesito ganar para un crédito hipotecario?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La regla general de los bancos es que la cuota del crédito no supere el 25% de tu sueldo bruto. Si la cuota es de 18 UF (aprox $735.000 a UF de julio de 2026), necesitarías ganar al menos $2.940.000 brutos mensuales." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es la tasa de interés en UF?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La tasa de interés en UF ya descuenta la inflación porque la UF se reajusta con el IPC. Una tasa de 4% en UF equivale al costo real del crédito. En comparación, un crédito en pesos tendría una tasa nominal más alta igual a tasa real más inflación esperada. La mayoría de los créditos hipotecarios en Chile son en UF." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es el sistema francés de amortización?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Es el sistema más común en Chile para créditos hipotecarios. La cuota es fija en UF durante todo el plazo. Al principio se paga más interés y menos capital; hacia el final se paga más capital y menos interés. El total pagado en intereses es mayor a plazo más largo." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto es el pie mínimo para un crédito hipotecario en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La ley chilena no fija un pie mínimo obligatorio, pero los bancos exigen en la práctica entre un 10% y un 20% del valor de la propiedad. BancoEstado acepta desde el 10% en algunos programas para primera vivienda. Un pie del 20% es el estándar más habitual y permite mejores tasas." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye el CAE de un crédito hipotecario?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La Carga Anual Equivalente (CAE) incorpora la tasa de interés, los seguros obligatorios de vida e incendio y todos los costos asociados al crédito. Es el indicador que permite comparar ofertas de distintos bancos en términos equivalentes. Exige siempre el CAE antes de firmar." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Conviene pagar anticipadamente el crédito hipotecario?",
+            "acceptedAnswer": { "@type": "Answer", "text": "En Chile, la ley permite prepagar créditos hipotecarios en UF sin multa cuando el monto prepagado supera el 25% del capital insoluto (Ley 18.010). Prepagar al inicio del crédito ahorra más intereses porque en el sistema francés los primeros años concentran la mayor carga de interés." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué diferencia hay entre crédito hipotecario y mutuo hipotecario?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ambos son préstamos con garantía hipotecaria sobre el inmueble pero difieren en su estructura legal. El crédito hipotecario lo otorga directamente el banco y queda en su cartera. El mutuo hipotecario endosable puede venderse a terceros como AFP o compañías de seguros, lo que generalmente permite tasas algo más bajas." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dolaruf.cl/hipotecas#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://dolaruf.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "Simulador Hipotecario", "item": "https://dolaruf.cl/hipotecas" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container container--wide">
+    <div class="ad-slot ad-slot--banner" aria-hidden="true">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1234567890" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container container--wide">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> <a href="/calculadora">Calculadoras</a> <span>&rsaquo;</span> Hipotecas
+      </nav>
+
+      <h1>Simulador de Crédito Hipotecario Chile</h1>
+
+      <!-- Simulador principal -->
+      <section class="section" aria-label="Simulador hipotecario">
+        <h2>Calcula tu cuota mensual</h2>
+        <div class="card calculator-card">
+          <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4);margin:0">
+            <div class="input-group">
+              <label for="hipo-monto-full">Precio propiedad (UF)</label>
+              <input type="text" id="hipo-monto-full" inputmode="decimal" placeholder="Ej: 4.000" autocomplete="off">
+            </div>
+            <div class="input-group">
+              <label for="hipo-pie">Pie (%)</label>
+              <input type="text" id="hipo-pie" inputmode="decimal" value="20" autocomplete="off">
+            </div>
+            <div class="input-group">
+              <label for="hipo-tasa">Tasa anual UF (%)</label>
+              <input type="text" id="hipo-tasa" inputmode="decimal" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="hipoteca-select" role="group" aria-label="Plazo en años" style="margin-top:var(--space-4)">
+            <button class="hipoteca-plazo-btn" data-anos="15" type="button">15 años</button>
+            <button class="hipoteca-plazo-btn active" data-anos="20" type="button">20 años</button>
+            <button class="hipoteca-plazo-btn" data-anos="25" type="button">25 años</button>
+            <button class="hipoteca-plazo-btn" data-anos="30" type="button">30 años</button>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4);margin-top:var(--space-4)">
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Monto a financiar</div>
+              <div class="mini-calc__result-value" id="hipo-financiar">--</div>
+            </div>
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Cuota mensual (UF)</div>
+              <div class="mini-calc__result-value" id="hipo-cuota-uf-full">--</div>
+            </div>
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Cuota mensual ($)</div>
+              <div class="mini-calc__result-value" id="hipo-cuota-clp-full">--</div>
+            </div>
+          </div>
+
+          <p class="calculator-info" id="hipo-info-full">Tasa referencial: cargando... | UF: cargando...</p>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Simulación referencial con sistema francés (cuota fija), usando tasa mensual = tasa anual ÷ 12. Algunos bancos componen la tasa mensualmente, lo que da una cuota levemente menor. No incluye seguros, gastos operacionales ni CAE. Consulta tu banco.</p>
+        </div>
+      </section>
+
+      <!-- Cuanto necesito ganar -->
+      <section class="section" aria-label="¿Cuánto necesito ganar?">
+        <h2>¿Cuánto necesito ganar?</h2>
+        <div class="card calculator-card">
+          <p style="margin-top:0;color:var(--color-text-secondary)">Los bancos exigen que la cuota del crédito no supere el <strong>25%</strong> de tu sueldo bruto (carga financiera máxima).</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4)">
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Sueldo bruto mínimo</div>
+              <div class="mini-calc__result-value" id="hipo-sueldo-bruto">--</div>
+              <div class="mini-calc__result-detail" id="hipo-sueldo-detalle"></div>
+            </div>
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Sueldo líquido estimado</div>
+              <div class="mini-calc__result-value" id="hipo-sueldo-liquido">--</div>
+              <div class="mini-calc__result-detail">Después de AFP (10%), salud (7%) y cesantía (0,6%). No descuenta el impuesto de 2ª categoría: calcula el líquido exacto en la <a href="/sueldo-neto">calculadora de sueldo líquido</a>.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0987654321" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <!-- Tabla de amortizacion -->
+      <section class="section" aria-label="Tabla de amortización">
+        <h2>Tabla de Amortización (primeros 12 meses)</h2>
+        <div class="table-wrapper">
+          <table id="hipo-amort-tabla">
+            <thead>
+              <tr>
+                <th>Mes</th>
+                <th>Cuota (UF)</th>
+                <th>Capital (UF)</th>
+                <th>Interés (UF)</th>
+                <th>Saldo (UF)</th>
+              </tr>
+            </thead>
+            <tbody id="hipo-amort-tbody">
+              <tr><td colspan="5">Ingresa los datos del crédito para ver la tabla.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="calculator-info">El interés se calcula sobre el saldo insoluto. En los primeros meses se paga más interés y menos capital.</p>
+      </section>
+
+      <!-- Comprar o arrendar -->
+      <section class="section" id="comprar-arrendar" aria-label="Calculadora comprar o arrendar">
+        <h2>¿Comprar o Arrendar?</h2>
+        <p>Compara el costo mensual de comprar con crédito hipotecario vs arrendar. El punto de equilibrio depende del precio, la tasa y el arriendo de la zona.</p>
+        <div class="card calculator-card">
+          <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4);margin:0">
+            <div class="input-group">
+              <label for="ca-precio">Precio propiedad (UF)</label>
+              <input type="text" id="ca-precio" inputmode="decimal" placeholder="Ej: 4.000" autocomplete="off">
+            </div>
+            <div class="input-group">
+              <label for="ca-arriendo">Arriendo mensual equiv. (UF)</label>
+              <input type="text" id="ca-arriendo" inputmode="decimal" placeholder="Ej: 15" autocomplete="off">
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--space-4);margin-top:var(--space-4)">
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Cuota hipotecaria (UF/mes)</div>
+              <div class="mini-calc__result-value" id="ca-cuota">--</div>
+              <div class="mini-calc__result-detail" id="ca-cuota-det"></div>
+            </div>
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Arriendo (UF/mes)</div>
+              <div class="mini-calc__result-value" id="ca-arriendo-val">--</div>
+              <div class="mini-calc__result-detail" id="ca-arriendo-det"></div>
+            </div>
+            <div class="mini-calc__result">
+              <div class="mini-calc__result-label">Veredicto</div>
+              <div class="mini-calc__result-value" id="ca-veredicto" style="font-size:var(--text-base)">--</div>
+              <div class="mini-calc__result-detail" id="ca-veredicto-det"></div>
+            </div>
+          </div>
+
+          <p class="calculator-info" id="ca-info" style="margin-top:var(--space-3)">Usa tasa y plazo del simulador de arriba.</p>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Simplificación: compara solo cuota vs arriendo. No incluye plusvalía de la propiedad, costos de mantención, contribuciones ni el costo de oportunidad del pie. Referencial.</p>
+        </div>
+      </section>
+
+      <!-- Links a bancos -->
+      <section class="section" aria-label="Simuladores de bancos">
+        <h2>Simuladores Oficiales de Bancos</h2>
+        <p style="color:var(--color-text-secondary);margin-bottom:var(--space-4)">Compara las condiciones reales en los simuladores de cada banco:</p>
+        <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+          <a href="https://www.bancoestado.cl/simulador-credito-hipotecario" class="card card--hero card--indicator" rel="noopener" target="_blank" style="text-align:center">
+            <p class="card__value" style="font-size:var(--text-base)">BancoEstado</p>
+            <p class="card__meta">Simulador hipotecario</p>
+          </a>
+          <!-- URLs verificadas en navegador el 16-07-2026 (las antiguas /personas/creditos/hipotecario daban 404/redirect) -->
+          <a href="https://sitiospublicos.bancochile.cl/personas/credito-hipotecario" class="card card--hero card--indicator" rel="noopener" target="_blank" style="text-align:center">
+            <p class="card__value" style="font-size:var(--text-base)">Banco de Chile</p>
+            <p class="card__meta">Crédito hipotecario</p>
+          </a>
+          <a href="https://banco.santander.cl/personas/credito-hipotecario/simulador" class="card card--hero card--indicator" rel="noopener" target="_blank" style="text-align:center">
+            <p class="card__value" style="font-size:var(--text-base)">Santander</p>
+            <p class="card__meta">Simulador hipotecario</p>
+          </a>
+          <a href="https://www.bci.cl/personas/credito-hipotecario" class="card card--hero card--indicator" rel="noopener" target="_blank" style="text-align:center">
+            <p class="card__value" style="font-size:var(--text-base)">BCI</p>
+            <p class="card__meta">Crédito hipotecario</p>
+          </a>
+        </div>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1122334455" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <!-- Cuanto cuesta un credito hipotecario -->
+      <section class="section" aria-label="Ejemplo costo crédito hipotecario">
+        <h2>¿Cuánto cuesta un crédito hipotecario?</h2>
+        <!-- Cifra referencial: actualizar si la UF se aleja (UF 16-07-2026: $40.844,79) -->
+        <p>El costo total de un crédito hipotecario depende del monto en UF, el valor de la UF al momento del crédito, la tasa de interés anual y el plazo. A julio de 2026, la UF se ubica en torno a <strong>$40.800</strong>.</p>
+        <p><strong>Ejemplo concreto:</strong> Supón que compras una propiedad de <strong>4.000 UF</strong>, das un pie del 20% (800 UF) y financias las 3.200 UF restantes a 20 años con una tasa de 4,12% anual en UF.</p>
+        <p><strong>Fórmula:</strong> Cuota mensual (UF) = Monto × [i × (1+i)^n] / [(1+i)^n − 1], donde i = tasa mensual y n = número de cuotas.</p>
+        <ul>
+          <li>Paso 1: Monto a financiar = 4.000 UF × (1 − 0,20) = <strong>3.200 UF</strong></li>
+          <li>Paso 2: Tasa mensual = 4,12% / 12 = 0,3433% mensual</li>
+          <li>Paso 3: Cuota en UF = 3.200 × [0,003433 × (1,003433)^240] / [(1,003433)^240 − 1] ≈ <strong>19,6 UF/mes</strong></li>
+          <li>Paso 4: Cuota en pesos (UF $40.800) = 19,6 × $40.800 ≈ <strong>$800.000/mes</strong></li>
+          <li>Paso 5: Total pagado en 20 años ≈ 4.704 UF → costo financiero total ≈ 1.504 UF en intereses</li>
+        </ul>
+        <p>Este valor no incluye seguros de vida e incendio (obligatorios, aprox 0,03–0,06 UF/mes adicional), gastos de escrituración ni el CAE. Usa el simulador de arriba para calcular con tu tasa exacta y pie real.</p>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <h2>Preguntas Frecuentes sobre Créditos Hipotecarios</h2>
+
+        <details>
+          <summary><h3>¿Cuánto es la cuota de un crédito hipotecario de 3.000 UF?</h3></summary>
+          <!-- 3.000 UF de crédito, 4,12%/12 mensual: 20 años = 18,37 UF ($750.305 a UF 40.844,79); 25 = 16,03; 30 = 14,53 (verificado 16-07-2026) -->
+          <p>Depende de la tasa y el plazo. Con una tasa de 4,12% anual en UF a 20 años,
+             la cuota mensual sería de aproximadamente 18,4 UF (unos $750.000 a UF de julio de 2026).
+             A 25 años baja a ~16 UF y a 30 años a ~14,5 UF. Usa el simulador de arriba
+             para calcular con tus condiciones exactas.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cuánto necesito ganar para un crédito hipotecario?</h3></summary>
+          <!-- 18 UF × $40.844,79 = $735.206; ÷0,25 = $2.940.825 (verificado 16-07-2026) -->
+          <p>La regla general de los bancos es que la cuota del crédito no supere el 25% de tu
+             sueldo bruto. Esto se llama "carga financiera máxima". Si la cuota es de 18 UF
+             (aprox $735.000 a UF de julio de 2026), necesitarías ganar al menos $2.940.000 brutos
+             mensuales. Algunos bancos aceptan hasta 30% si no tienes otras deudas.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué es la tasa de interés en UF?</h3></summary>
+          <p>La tasa de interés en UF ya descuenta la inflación (porque la UF se reajusta con el IPC).
+             Una tasa de 4% en UF equivale al costo real del crédito. En comparación, un crédito en
+             pesos tendría una tasa nominal más alta (tasa real + inflación esperada). La mayoría de
+             los créditos hipotecarios en Chile son en UF.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué es el sistema francés de amortización?</h3></summary>
+          <p>Es el sistema más común en Chile para créditos hipotecarios. La cuota es fija en UF
+             durante todo el plazo. Al principio se paga más interés y menos capital; hacia el final
+             se paga más capital y menos interés. El total pagado en intereses es mayor a plazo más largo.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cuánto es el pie mínimo para un crédito hipotecario en Chile?</h3></summary>
+          <p>La ley chilena no fija un pie mínimo obligatorio, pero los bancos exigen en la práctica entre un <strong>10% y un 20%</strong> del valor de la propiedad. BancoEstado acepta desde el 10% en algunos programas para primera vivienda. Con un pie menor, la cuota sube y también los requisitos de sueldo. Un pie del 20% es el estándar más habitual: reduce el monto financiado y mejora la tasa ofrecida.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué incluye el CAE de un crédito hipotecario?</h3></summary>
+          <p>La Carga Anual Equivalente (CAE) incorpora la tasa de interés, los seguros obligatorios (vida e incendio) y todos los costos asociados al crédito. Es el indicador que permite comparar ofertas de distintos bancos en términos equivalentes. Un crédito con tasa de 4,12% puede tener un CAE de 4,8–5,2% una vez sumados seguros y gastos. Exige siempre el CAE antes de firmar.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Conviene pagar anticipadamente el crédito hipotecario?</h3></summary>
+          <p>En Chile, la ley permite prepagar créditos hipotecarios en UF sin multa cuando el monto prepagado supera el 25% del capital insoluto (Ley 18.010). Prepagar al inicio del crédito ahorra más intereses porque en el sistema francés los primeros años concentran la mayor carga de interés. Si tienes excedentes, aplicarlos al capital puede reducir el plazo en años y ahorrar varias decenas de UF en intereses totales.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué diferencia hay entre crédito hipotecario y mutuo hipotecario?</h3></summary>
+          <p>Ambos son préstamos con garantía hipotecaria sobre el inmueble, pero difieren en su estructura legal. El <strong>crédito hipotecario</strong> lo otorga directamente el banco y queda en su cartera. El <strong>mutuo hipotecario endosable</strong> puede venderse a terceros (AFP, compañías de seguros), lo que generalmente permite tasas algo más bajas. En la práctica, para el comprador el funcionamiento es similar: cuota mensual fija en UF durante el plazo pactado.</p>
+        </details>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dólar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/hipotecas">Hipotecas</a></li>
+        <li><a href="/sueldo-neto">Sueldo Líquido</a></li>
+        <li><a href="/boleta">Boleta Honorarios</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/fmt.js"></script>
+  <script defer src="/js/hipotecas-page.js"></script>
+
+</body>
+</html>

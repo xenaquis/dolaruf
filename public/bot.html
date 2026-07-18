@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>dolarufBot — Políticas de Crawling | dolaruf.cl</title>
+  <meta name="description" content="Información sobre dolarufBot: el bot que consulta precios públicos de casas de cambio chilenas para el comparador de dolaruf.cl. Frecuencia y contacto.">
+  <meta property="og:title" content="dolarufBot — Políticas de Crawling">
+  <meta property="og:description" content="Información sobre el bot de dolaruf.cl que consulta precios públicos de casas de cambio chilenas cada 4 horas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/bot">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta name="robots" content="index, follow, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/bot">
+  <link rel="alternate" hreflang="es-CL" href="https://dolaruf.cl/bot">
+  <link rel="alternate" hreflang="es" href="https://dolaruf.cl/bot">
+  <link rel="alternate" hreflang="x-default" href="https://dolaruf.cl/">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "dolarufBot — Politicas de Crawling",
+    "description": "Informacion publica sobre el bot dolarufBot/1.0 que opera desde dolaruf.cl para consultar precios de casas de cambio chilenas.",
+    "url": "https://dolaruf.cl/bot",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "dolaruf.cl",
+      "url": "https://dolaruf.cl"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dolar</a>
+        <a href="/comparador-dolar">Dolar barato</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> dolarufBot
+      </nav>
+
+      <h1>dolarufBot &mdash; Políticas de Crawling</h1>
+
+      <p><strong>User-Agent:</strong> <code>dolarufBot/1.0 +https://dolaruf.cl/bot</code></p>
+
+      <section class="section">
+        <h2>Que es dolarufBot</h2>
+        <p>dolarufBot es el bot operado por <a href="https://dolaruf.cl">dolaruf.cl</a> para consultar precios publicos de casas de cambio y fintech chilenas. Los datos obtenidos alimentan el <a href="/comparador-dolar">comparador de dolar</a>, que ayuda a usuarios chilenos a encontrar el tipo de cambio mas conveniente para comprar o vender dolares.</p>
+        <p>El bot es operado por el equipo de dolaruf.cl. No vendemos datos ni los compartimos con terceros.</p>
+      </section>
+
+      <section class="section">
+        <h2>Fuentes consultadas</h2>
+        <p>El bot consulta exclusivamente endpoints publicos (HTML server-rendered o APIs publicas sin autenticacion). Fuentes actuales:</p>
+        <ul>
+          <li><strong>APIs publicas:</strong> dolarapi.com, api.buda.com, api.wise.com</li>
+          <li><strong>Endpoints JSON publicos:</strong> guinazu.cl (<code>/wp-json/guinazu/v1/rates</code>)</li>
+          <li><strong>HTML server-rendered:</strong> ccostero.cl, cambiossuiza.com, y otras casas de cambio configuradas (ver <a href="/comparador-dolar">comparador</a>)</li>
+        </ul>
+        <p>No scrapeamos bancos (Santander, BCI, Banco de Chile). La Ley 21.459 de Chile prohibe el bypass de medidas de seguridad informatica, por lo que para bancos mostramos un precio <strong>estimado</strong> calculado como dolar observado x 1.04.</p>
+      </section>
+
+      <section class="section">
+        <h2>Frecuencia de consulta</h2>
+        <p>El bot se ejecuta <strong>cada 4 horas</strong> (6 veces al dia, aproximadamente a las 00:00, 04:00, 08:00, 12:00, 16:00 y 20:00 UTC). Cada ejecucion consulta una sola vez cada fuente. La frecuencia total es menor a cualquier usuario activo de los sitios consultados.</p>
+      </section>
+
+      <section class="section">
+        <h2>Metodos de extraccion</h2>
+        <p>Utilizamos badges transparentes en el comparador para indicar como se obtuvo cada precio:</p>
+        <ul>
+          <li><code>[API]</code> &mdash; API publica oficial del proveedor (ej: Buda, Wise, dolarapi.com)</li>
+          <li><code>[JSON]</code> &mdash; Endpoint JSON custom publicado por la propia casa de cambio</li>
+          <li><code>[MAN]</code> &mdash; Precio ingresado manualmente desde un Google Sheet (AFEX, Cambios Chile)</li>
+          <li><code>[EST]</code> &mdash; Estimado (bancos, sin scraping, calculado como observado x 1.04)</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Respeto por la infraestructura</h2>
+        <ul>
+          <li><strong>Frecuencia baja:</strong> 6 requests por dia por fuente, menor a cualquier usuario activo.</li>
+          <li><strong>User-Agent identificable:</strong> <code>dolarufBot/1.0 +https://dolaruf.cl/bot</code> incluye esta URL de contacto.</li>
+          <li><strong>Respetamos robots.txt:</strong> Si tu sitio desea bloquearnos, agrega <code>User-agent: dolarufBot</code> con <code>Disallow: /</code> en tu robots.txt. Lo respetaremos en la siguiente ejecucion del cron.</li>
+          <li><strong>Sin redistribucion de HTML:</strong> No distribuimos el HTML completo, solo los valores numericos extraidos (compra/venta USD en pesos chilenos).</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Contacto</h2>
+        <p>Si operas una casa de cambio listada y deseas solicitar cambios (eliminar tu sitio, modificar frecuencia, corregir datos), escribe a traves de <a href="/contacto">nuestra pagina de contacto</a>. Respondemos en 48 horas habiles.</p>
+      </section>
+
+      <section class="section">
+        <h2>Transparencia de datos</h2>
+        <p>El modelo de comisiones, los fees de Buda (taker_fee dinamico), y la logica de estimacion bancaria estan documentados en <a href="/about">Acerca de dolaruf.cl</a>.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dolar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quienes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+        <li><a href="/bot">Bot</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/analytics.js"></script>
+
+</body>
+</html>

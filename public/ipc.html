@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>IPC Chile Hoy — Inflación Mensual, Tabla y Calculadora | dolaruf.cl</title>
+  <meta name="description" content="IPC Chile actualizado. Inflación mensual y acumulada anual. Tabla de variaciones mensuales y calculadora de poder adquisitivo.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/ipc">
+  <link rel="alternate" hreflang="es-CL" href="https://dolaruf.cl/ipc">
+  <link rel="alternate" hreflang="es" href="https://dolaruf.cl/ipc">
+  <link rel="alternate" hreflang="x-default" href="https://dolaruf.cl/">
+  <meta name="keywords" content="ipc chile, inflacion mensual chile, ipc hoy, variacion ipc, calculadora ipc, poder adquisitivo">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/ipc">
+  <meta property="og:title" content="IPC Chile — Inflación Mensual y Calculadora de Poder Adquisitivo">
+  <meta property="og:description" content="IPC Chile actualizado. Tabla de inflación mensual, acumulada y calculadora de erosión del poder adquisitivo.">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="UF Hoy">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <!-- Datos del indicador: preload paralelo al JS (recorta ~1 RTT del render) -->
+  <link rel="preload" href="/api/data?key=ipc" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "IPC Chile — Inflacion Mensual",
+        "url": "https://dolaruf.cl/ipc",
+        "isPartOf": { "@id": "https://dolaruf.cl/#website" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dolaruf.cl/ipc#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es el IPC en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El Índice de Precios al Consumidor (IPC) mide la variación de precios de una canasta de bienes y servicios representativa del consumo de los hogares chilenos. Lo publica mensualmente el Instituto Nacional de Estadísticas (INE)." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo afecta el IPC a la UF?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La UF se reajusta mensualmente según la variación del IPC del mes anterior. Si el IPC sube 0,3%, la UF del mes siguiente será 0,3% más alta. Por eso la UF es un instrumento que protege el valor real de los contratos contra la inflación." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Quién publica el IPC en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El IPC es publicado mensualmente por el Instituto Nacional de Estadísticas (INE) de Chile. Los datos del IPC provienen de una encuesta de precios en más de 30.000 establecimientos en todo el país." }
+          }
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://dolaruf.cl/ipc#dataset",
+        "name": "IPC Chile — Inflación Mensual",
+        "description": "Índice de Precios al Consumidor (IPC) mensual de Chile, publicado por el Instituto Nacional de Estadísticas (INE). Mide la variación de precios de la canasta básica.",
+        "url": "https://dolaruf.cl/ipc",
+        "variableMeasured": {
+          "@type": "PropertyValue",
+          "name": "IPC mensual",
+          "unitCode": "P1"
+        },
+        "provider": {
+          "@type": "Organization",
+          "name": "Instituto Nacional de Estadísticas (INE) Chile",
+          "url": "https://www.ine.gob.cl"
+        },
+        "isAccessibleForFree": true,
+        "inLanguage": "es-CL",
+        "isPartOf": { "@id": "https://dolaruf.cl/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dolaruf.cl/ipc#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://dolaruf.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "IPC", "item": "https://dolaruf.cl/ipc" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/comparador-dolar">Dólar barato</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container container--wide">
+    <div class="ad-slot ad-slot--banner" aria-hidden="true">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1234567890" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container container--wide">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> IPC
+      </nav>
+
+      <h1>IPC Chile — Inflación Mensual</h1>
+
+      <!-- V7: fallback SIN cifras — antes decia "junio de 2026: 0,3%" hardcodeado (falso) -->
+      <p id="ipc-prose-temporal" class="card__meta">
+        IPC mensual a <time id="ipc-prose-fecha">&uacute;ltimo mes publicado</time>:
+        <strong><span id="ipc-prose-valor">--</span></strong>.
+        Fuente: INE (Instituto Nacional de Estadísticas).
+      </p>
+
+      <!-- Hero: valor IPC actual -->
+      <section class="section" aria-label="IPC actual">
+        <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4);">
+          <div class="card card--highlight">
+            <p class="card__meta" style="margin-top:0">Variación mensual</p>
+            <p class="card__value" id="ipc-valor-mes" style="font-size:var(--text-hero)">--</p>
+            <p class="card__meta" id="ipc-fecha-mes">Cargando...</p>
+          </div>
+          <div class="card">
+            <p class="card__meta" style="margin-top:0">Acumulado año</p>
+            <p class="card__value" id="ipc-valor-acum" style="font-size:var(--text-hero)">--</p>
+            <p class="card__meta" id="ipc-label-acum">Inflación acumulada (año del último dato)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Calculadora IPC -->
+      <section class="section" id="calculadora-ipc" aria-label="Calculadora de inflación y poder adquisitivo">
+        <h2>Calculadora de Poder Adquisitivo</h2>
+        <p>La inflación reduce el poder de compra de tus pesos: calcula cuánto vale un monto según el IPC acumulado del último año con datos publicados.</p>
+        <div class="card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="ipc-calc-monto">Monto en pesos ($)</label>
+              <input type="text" id="ipc-calc-monto" inputmode="decimal" placeholder="Ej: 1.000.000" autocomplete="off">
+            </div>
+            <div class="calculator-arrow" aria-hidden="true">&#8594;</div>
+            <div class="input-group">
+              <label>Poder adquisitivo equivalente</label>
+              <div class="ipc-calc-result" id="ipc-calc-resultado" style="padding: var(--space-3) var(--space-4); background: var(--color-surface-alt); border-radius: var(--radius); font-size: var(--text-xl); font-weight: 700; color: var(--color-primary);">--</div>
+            </div>
+          </div>
+          <p class="calculator-info" id="ipc-calc-info">IPC acumulado: cargando...</p>
+          <p class="calculator-info" id="ipc-calc-perdida" style="color: var(--color-down);"></p>
+        </div>
+      </section>
+
+      <!-- Comparar inflacion entre fechas -->
+      <section class="section" id="ipc-comparar" aria-label="Comparar inflación entre fechas">
+        <h2>Compara la Inflación entre Fechas</h2>
+        <p>Si firmaste contrato o te fijaron el sueldo en un mes anterior, calcula cuánto perdiste por inflación desde esa fecha.</p>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="ipc-desde-mes">Mes de referencia</label>
+              <select id="ipc-desde-mes" class="ipc-compare__select">
+                <option value="">Cargando meses...</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label for="ipc-compare-monto">Monto original ($)</label>
+              <input type="text" id="ipc-compare-monto" inputmode="decimal" placeholder="Ej: 800.000" autocomplete="off">
+            </div>
+          </div>
+          <div id="ipc-compare-result" style="margin-top:var(--space-3)"></div>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Cálculo compuesto (multiplicando los factores mensuales) entre el mes elegido y el último mes con IPC publicado. Fuente: INE vía mindicador.cl.</p>
+        </div>
+      </section>
+
+      <!-- Insights IPC -->
+      <div id="ipc-insights" style="display:none"></div>
+
+      <!-- Erosion sueldo por IPC -->
+      <section class="section" id="erosion-sueldo" aria-label="Erosión del sueldo por inflación">
+        <h2>Erosión de tu Sueldo por Inflación</h2>
+        <p>Si tu sueldo no ha subido, la inflación ya te bajó el sueldo real. Calcula cuánto perdiste.</p>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="ipc-sueldo">Tu sueldo líquido mensual ($)</label>
+              <input type="text" id="ipc-sueldo" inputmode="decimal" placeholder="Ej: 800.000" autocomplete="off">
+            </div>
+            <div class="calculator-arrow" aria-hidden="true">&#8594;</div>
+            <div class="input-group">
+              <label>Poder de compra real</label>
+              <div id="ipc-sueldo-real" style="padding:var(--space-3) var(--space-4);background:var(--color-surface-alt);border-radius:var(--radius);font-size:var(--text-xl);font-weight:700;color:var(--color-primary)">--</div>
+            </div>
+          </div>
+          <div id="ipc-sueldo-detalle" style="margin-top:var(--space-3);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--space-3);font-size:var(--text-sm);color:var(--color-text-secondary)"></div>
+          <p class="calculator-info" id="ipc-sueldo-info">IPC acumulado: cargando...</p>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Cálculo referencial basado en el IPC acumulado del último año con datos publicados. Para mantener tu poder adquisitivo, tu sueldo debería subir al menos la inflación.</p>
+        </div>
+      </section>
+
+      <!-- Tabla IPC 12 meses -->
+      <section class="section" aria-label="Tabla IPC últimos 12 meses">
+        <h2>IPC mensual — últimos 12 meses</h2>
+        <div class="table-wrapper">
+          <table id="ipc-tabla-12">
+            <thead>
+              <tr>
+                <th scope="col">Mes</th>
+                <th scope="col">Variación</th>
+                <th scope="col">Acumulado año</th>
+              </tr>
+            </thead>
+            <tbody id="ipc-tbody-12">
+              <tr><td colspan="3">Cargando datos...</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">El acumulado de la tabla se calcula componiendo las variaciones mensuales (redondeadas a un decimal), por lo que puede diferir en ±0,1 punto del acumulado oficial que el INE calcula sobre el índice.</p>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0987654321" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <!-- Grafico IPC -->
+      <section class="section" aria-label="Gráfico IPC 12 meses">
+        <h2>Gráfico IPC — último año</h2>
+        <div class="chart-container">
+          <canvas id="ipc-chart" aria-label="Gráfico de barras con la variación mensual del IPC en los últimos 12 meses" role="img"></canvas>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <h2>Preguntas Frecuentes sobre el IPC</h2>
+
+        <details>
+          <summary><h3>¿Qué es el IPC en Chile?</h3></summary>
+          <p>El Índice de Precios al Consumidor (IPC) mide la variación de precios de una canasta de bienes y
+             servicios representativa del consumo de los hogares chilenos. Lo publica mensualmente el
+             <strong>Instituto Nacional de Estadísticas (INE)</strong>. Es el indicador oficial de inflación de Chile.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cómo afecta el IPC a la UF?</h3></summary>
+          <p>La UF se reajusta mensualmente según la variación del IPC del mes anterior. Si el IPC sube
+             0,3%, la UF del mes siguiente subirá 0,3%. Por eso la UF es un instrumento que <strong>protege
+             el valor real</strong> de los contratos: un préstamo hipotecario en UF se indexa a la inflación,
+             lo que protege al banco pero también garantiza que el deudor no pague menos en términos reales.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué incluye la canasta del IPC?</h3></summary>
+          <p>La canasta del IPC incluye más de 300 productos y servicios agrupados en 12 divisiones:
+             alimentos, bebidas, vivienda, equipamiento del hogar, salud, transporte, comunicaciones,
+             recreación, educación, restaurantes y hoteles, bienes y servicios varios. El INE actualiza
+             la composición de la canasta periódicamente para reflejar los cambios en los patrones de consumo.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cuándo se publica el IPC?</h3></summary>
+          <p>El INE publica el IPC mensual generalmente entre el <strong>7 y 9 de cada mes</strong>, correspondiendo
+             al mes anterior. Por ejemplo, el IPC de enero se publica en la primera semana de febrero.
+             El dato se difunde simultáneamente a través del sitio web del INE y los medios de comunicación.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué diferencia hay entre IPC mensual e IPC acumulado?</h3></summary>
+          <p>El IPC mensual mide la variación de precios respecto al mes anterior (ej: +0,3% en enero).
+             El IPC acumulado recoge la variación desde enero del año en curso: se calcula componiendo
+             (multiplicando) los factores mensuales, no sumándolos, aunque para inflación baja el resultado
+             es muy parecido. El IPC interanual compara con el mismo mes del año anterior.
+             La UF se reajusta según el IPC mensual.</p>
+        </details>
+
+      </section>
+
+      <p class="card__meta"><strong>¿Arriendas?</strong> Calcula cuánto sube tu arriendo con el IPC acumulado en la
+         <a href="/arriendo">calculadora de reajuste de arriendo</a>. Ver también
+         <a href="/uf">valor UF hoy</a> y <a href="/convertir">conversor de monedas</a>.</p>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1122334455" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dólar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/ipc">IPC</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/sueldo-neto">Sueldo Líquido</a></li>
+        <li><a href="/arriendo">Reajuste Arriendo</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; INE / Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/chart-loader.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/fmt.js"></script>
+  <script defer src="/js/insights.js"></script>
+  <script defer src="/js/ipc-page.js"></script>
+
+</body>
+</html>

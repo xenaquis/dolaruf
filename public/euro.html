@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>Euro Hoy Chile — Valor, Calculadora EUR a Pesos | dolaruf.cl</title>
+  <meta name="description" content="Valor del euro hoy en Chile. Calculadora euros a pesos chilenos, tabla últimos 30 días y gráfico anual del tipo de cambio.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/euro">
+  <link rel="alternate" hreflang="es-CL" href="https://dolaruf.cl/euro">
+  <link rel="alternate" hreflang="es" href="https://dolaruf.cl/euro">
+  <link rel="alternate" hreflang="x-default" href="https://dolaruf.cl/">
+  <meta name="keywords" content="euro hoy chile, valor euro chile, tipo cambio euro peso chileno, euro a pesos, convertir euros a pesos chilenos, calculadora euro">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/euro">
+  <meta property="og:title" content="Euro Hoy Chile — Valor y Calculadora EUR a Pesos">
+  <meta property="og:description" content="Valor del euro hoy en Chile. Calculadora euros a pesos, tabla 30 días y gráfico anual.">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="UF Hoy">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <!-- Datos del indicador: preload paralelo al JS (recorta ~1 RTT del render) -->
+  <link rel="preload" href="/api/data?key=euro" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Euro Hoy Chile — Valor, Calculadora EUR a Pesos | dolaruf.cl",
+        "description": "Valor del euro hoy en Chile. Calculadora euros a pesos chilenos, tabla últimos 30 días y gráfico anual del tipo de cambio.",
+        "url": "https://dolaruf.cl/euro",
+        "isPartOf": { "@id": "https://dolaruf.cl/#website" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dolaruf.cl/euro#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuál es el valor del euro en Chile hoy?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El valor del euro en Chile se actualiza cada día hábil según las transacciones del mercado cambiario formal. El Banco Central de Chile publica el tipo de cambio oficial. Puedes consultar el valor actualizado en la parte superior de esta página." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Dónde puedo cambiar euros en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Puedes cambiar euros en casas de cambio autorizadas por la CMF, bancos comerciales, y algunos hoteles. Las casas de cambio del centro de Santiago suelen ofrecer mejores tasas. Compara siempre con el valor oficial del Banco Central antes de cambiar." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué factores afectan el precio del euro en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El tipo de cambio euro/peso depende de: la política monetaria del Banco Central Europeo y del Banco Central de Chile, el diferencial de tasas de interés, el precio del cobre, la balanza comercial entre Chile y la zona euro, y factores de riesgo global." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Conviene comprar euros ahora o esperar?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No es posible predecir con certeza el movimiento del tipo de cambio. Puedes usar el termómetro y la tabla histórica de esta página para ver si el euro está en la parte alta o baja de su rango reciente. Si planeas viajar, considera dividir tus compras de divisas en varias fechas para promediar el precio." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia entre el euro oficial y el euro en casas de cambio?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El valor publicado por el Banco Central de Chile es el tipo de cambio del mercado formal, usado como referencia oficial. Las casas de cambio y bancos aplican un spread sobre ese valor: venden el euro un poco más caro y lo compran un poco más barato. Compara siempre el valor ofrecido con el valor oficial para evaluar el costo real de la operación." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El euro y el dólar se mueven igual frente al peso chileno?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No necesariamente. El euro y el dólar son divisas distintas con sus propias dinámicas. Cuando el dólar se fortalece globalmente, el euro puede debilitarse frente al dólar pero no necesariamente frente al peso chileno. El precio del cobre y la situación económica de la zona euro también influyen de forma independiente en el tipo de cambio euro/peso." }
+          }
+        ]
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://dolaruf.cl/euro#dataset",
+        "name": "Euro en Chile",
+        "description": "Valor del euro en Chile publicado por el Banco Central. Tipo de cambio oficial EUR/CLP del mercado formal, actualizado cada día hábil.",
+        "url": "https://dolaruf.cl/euro",
+        "variableMeasured": {
+          "@type": "PropertyValue",
+          "name": "Euro",
+          "unitCode": "CLP"
+        },
+        "temporalCoverage": "2000-01-01/..",
+        "provider": {
+          "@type": "Organization",
+          "name": "Banco Central de Chile",
+          "url": "https://www.bcentral.cl"
+        },
+        "isAccessibleForFree": true,
+        "inLanguage": "es-CL",
+        "isPartOf": { "@id": "https://dolaruf.cl/#website" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dolaruf.cl/euro#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://dolaruf.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "Euro", "item": "https://dolaruf.cl/euro" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/comparador-dolar">Dólar barato</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container container--wide">
+    <div class="ad-slot ad-slot--banner" aria-hidden="true">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1234567890" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container container--wide">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> Euro
+      </nav>
+
+      <h1 class="h1--dyn">Valor del Euro Hoy en Chile</h1>
+
+      <p id="euro-prose-temporal" class="card__meta">
+        Euro al <time id="euro-prose-fecha">6 de junio de 2026</time>:
+        <strong>$<span id="euro-prose-valor">970</span></strong>.
+        Fuente: Banco Central de Chile.
+      </p>
+
+      <p class="card__meta">
+        El euro es la moneda oficial de la zona euro y una de las divisas más transadas en Chile.
+        Su cotización en pesos chilenos varía diariamente según las condiciones del mercado cambiario
+        formal y es publicada por el Banco Central de Chile. El euro es relevante para importaciones
+        desde Europa, viajes, remesas y contratos internacionales.
+      </p>
+
+      <section class="section" aria-label="Valor euro hoy">
+        <div class="card card--highlight">
+          <p class="card__value" id="euro-valor-hoy" style="font-size:var(--text-hero)">--</p>
+          <p class="card__meta" id="euro-fecha-hoy">Cargando valor euro...</p>
+          <span class="card__variation" id="euro-variacion"></span>
+        </div>
+        <div id="euro-thermometer"></div>
+        <div id="euro-insights" style="display:none"></div>
+      </section>
+
+      <section class="section" aria-label="Tabla euro últimos 30 días">
+        <h2>Euro últimos 30 días</h2>
+        <div class="table-wrapper table-wrapper--fixed">
+          <table id="euro-tabla-30">
+            <thead>
+              <tr><th>Fecha</th><th>Valor (CLP)</th><th>Variación</th></tr>
+            </thead>
+            <tbody id="euro-tbody-30">
+              <tr><td colspan="3">Cargando datos...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0987654321" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <section class="section" aria-label="Gráfico euro 365 días">
+        <h2>Gráfico euro últimos 365 días</h2>
+        <div class="chart-container">
+          <canvas id="euro-chart-365" aria-label="Gráfico de línea con el valor del euro en los últimos 365 días" role="img"></canvas>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Calculadora euros a pesos">
+        <h2>Calculadora Euros a Pesos Chilenos</h2>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="euro-calc-eur">Monto en EUR</label>
+              <input type="text" id="euro-calc-eur" inputmode="decimal" placeholder="Ej: 100" autocomplete="off">
+            </div>
+            <div class="calculator-arrow" aria-hidden="true">&#8596;</div>
+            <div class="input-group">
+              <label for="euro-calc-clp">Monto en CLP ($)</label>
+              <input type="text" id="euro-calc-clp" inputmode="decimal" placeholder="Ej: 1.060.000" autocomplete="off">
+            </div>
+          </div>
+          <p class="calculator-info" id="euro-calc-info">Valor euro usado: cargando...</p>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Valor referencial (BCCh). No constituye asesoría financiera.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Como afecta el euro a Chile">
+        <h2>¿Cómo afecta el euro a Chile?</h2>
+        <p>
+          Chile mantiene importantes vínculos comerciales con la zona euro: maquinaria, vehículos,
+          productos farmacéuticos y químicos representan una parte significativa de las importaciones
+          chilenas desde Europa. Un euro más caro encarece estos bienes y puede elevar la inflación
+          importada. Además, empresas chilenas con deuda o contratos denominados en euros están
+          directamente expuestas a las fluctuaciones del tipo de cambio.
+        </p>
+        <p>
+          Para los viajeros chilenos a Europa, el tipo de cambio euro/peso determina el costo real
+          del viaje. Una variación del 5% en el euro puede significar decenas de miles de pesos de
+          diferencia en un presupuesto de viaje típico. Monitorear el valor del euro con anticipación
+          permite planificar compras de divisas en momentos más favorables.
+        </p>
+        <p><strong>Fórmula:</strong> monto en EUR × tipo de cambio CLP/EUR = monto en CLP</p>
+        <ul>
+          <li>100 EUR × $1.000 = <strong>$100.000 CLP</strong></li>
+          <li>500 EUR × $1.000 = <strong>$500.000 CLP</strong></li>
+        </ul>
+        <p class="card__meta">Ejemplo con cifra redonda hipotética. Ver el valor real del día en la calculadora de esta página.</p>
+      </section>
+
+      <!-- Búsqueda Euro por fecha -->
+      <section class="section" aria-label="Buscar valor del euro por fecha">
+        <h2>¿Cuánto era el euro en una fecha anterior?</h2>
+        <p style="color:var(--color-text-secondary);font-size:var(--text-sm)">Consulta el valor oficial del euro (Banco Central) para una fecha específica.</p>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="euro-fecha-lookup">Fecha</label>
+              <input type="date" id="euro-fecha-lookup" min="2010-01-01" style="width:100%;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius);background:var(--color-surface);color:var(--color-text);font-size:var(--text-base)">
+            </div>
+          </div>
+          <div id="euro-fecha-lookup-result" style="display:none;margin-top:var(--space-3)" aria-live="polite"></div>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">Valor oficial del euro (BCCh). Solo días hábiles — no se publica en fines de semana ni feriados.</p>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <h2>Preguntas Frecuentes sobre el Euro</h2>
+
+        <details>
+          <summary><h3>¿Cuál es el valor del euro en Chile hoy?</h3></summary>
+          <p>El valor del euro en Chile se actualiza cada día hábil según las transacciones del mercado
+             cambiario formal. El Banco Central de Chile publica el tipo de cambio oficial. Puedes
+             consultar el valor actualizado en la parte superior de esta página.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Dónde puedo cambiar euros en Chile?</h3></summary>
+          <p>Puedes cambiar euros en casas de cambio autorizadas por la CMF, bancos comerciales, y
+             algunos hoteles. Las casas de cambio del centro de Santiago suelen ofrecer mejores tasas.
+             Compara siempre con el valor oficial del Banco Central antes de cambiar.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué factores afectan el precio del euro en Chile?</h3></summary>
+          <p>El tipo de cambio euro/peso depende de: la política monetaria del Banco Central Europeo
+             y del Banco Central de Chile, el diferencial de tasas de interés, el precio del cobre,
+             la balanza comercial entre Chile y la zona euro, y factores de riesgo global.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Conviene comprar euros ahora o esperar?</h3></summary>
+          <p>No es posible predecir con certeza el movimiento del tipo de cambio. Sin embargo, puedes
+             usar el termómetro y la tabla histórica de esta página para ver si el euro está en la parte
+             alta o baja de su rango reciente. Si planeas viajar, considera dividir tus compras de
+             divisas en varias fechas para promediar el precio.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Cuál es la diferencia entre el euro oficial y el euro en casas de cambio?</h3></summary>
+          <p>El valor publicado por el Banco Central de Chile es el tipo de cambio del mercado formal,
+             usado como referencia oficial. Las casas de cambio y bancos aplican un spread (diferencia)
+             sobre ese valor: venden el euro un poco más caro y lo compran un poco más barato. Compara
+             siempre el valor ofrecido con el valor oficial para evaluar el costo real de la operación.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿El euro y el dólar se mueven igual frente al peso chileno?</h3></summary>
+          <p>No necesariamente. El euro y el dólar son divisas distintas con sus propias dinámicas.
+             Cuando el dólar se fortalece globalmente (por ejemplo, ante crisis internacionales), el
+             euro puede debilitarse frente al dólar pero no necesariamente frente al peso chileno.
+             El precio del cobre y la situación económica de la zona euro también influyen de forma
+             independiente en el tipo de cambio euro/peso.</p>
+        </details>
+      </section>
+
+      <section class="section" aria-label="Historial del euro por mes">
+        <h2>Historial del euro por mes</h2>
+        <p class="card__meta">Promedio, mínimo y máximo del euro observado de cada mes:</p>
+        <ul id="euro-meses-links">
+          <li><a href="/euro">Ver euro observado de hoy</a></li>
+        </ul>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1122334455" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dólar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/chart-loader.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/fmt.js"></script>
+  <script defer src="/js/insights.js"></script>
+  <script defer src="/js/euro-page.js"></script>
+
+</body>
+</html>

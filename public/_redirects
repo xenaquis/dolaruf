@@ -1,0 +1,11 @@
+# Honeypot anti-scraper: manejado por functions/trampa-bot.js (retorna 403)
+# La regla con status 403 en _redirects es ignorada por Cloudflare Pages.
+
+# CANON-01: www -> non-www manejado por functions/_middleware.js
+# (Cloudflare Pages _redirects no soporta matching de hostname completo)
+
+# CANON-02: /index.html -> / (caso especial antes del splat generico)
+/index.html / 301
+
+# CANON-02: eliminar extension .html de cualquier pagina
+/*.html /:splat 301

@@ -1,0 +1,61 @@
+name = "dolaruf-cron"
+main = "index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Cron: cada 4 horas UTC
+# UF se publica el día anterior: cron de medianoche Chile (03:00 UTC) la captura bien
+# 0 */4 * * * = 00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC
+[triggers]
+crons = ["0 */4 * * *"]
+
+# KV binding — reemplazar id con namespace real:
+#   npx wrangler kv namespace create CACHE_KV
+#   o: Cloudflare Dashboard → Workers & Pages → KV → Create "dolaruf-cache"
+# IMPORTANTE: vincular el mismo namespace en Cloudflare Pages:
+#   Pages → Settings → Functions → KV namespace bindings → CACHE_KV
+[[kv_namespaces]]
+binding = "CACHE_KV"
+id = "0f9153564be44c07b291c55d8bb05526"
+
+# Variables de entorno — configurar en Cloudflare Dashboard, NO aquí:
+# Workers & Pages → dolaruf-cron → Settings → Variables and Secrets
+#
+# CMF_API_KEY (obligatorio — fuente primaria de indicadores):
+#   Registrar en https://api.cmfchile.cl → obtener API key
+#   Usado para: UF, UTM, Dólar, Euro, IPC
+#   ⚠ DIAGNÓSTICO 2026-07-16: la key en .dev.vars (y probablemente el secret del
+#   Worker) responde HTTP 421 CodigoError 91 "API key no valida" — NO era el UA.
+#   Acción: obtener key nueva en api.cmfchile.cl y `wrangler secret put CMF_API_KEY`.
+#   Las credenciales BCCh también fallan: Codigo -5 "Invalid username or password"
+#   → re-registrar/actualizar BCCH_USER + BCCH_PASS.
+#
+# BCCH_USER (obligatorio — fuente secundaria / TPM):
+#   Email registrado en API BDE del Banco Central de Chile
+#   https://si3.bcentral.cl/Bdemovil/BDE/RegistroUsuario
+#
+# BCCH_PASS (obligatorio — secret):
+#   Password de la API BDE BCCh — NUNCA en código, solo como secret
+#
+# CRON_SECRET (obligatorio para trigger manual):
+#   Secret para /trigger?secret=TU_SECRET — usar string aleatorio largo
+#
+# SHEET_CONFIG_URL (recomendado — habilita control via Google Sheet):
+#   URL del Apps Script que sirve config JSON desde el Sheet
+#   Ej: https://script.google.com/macros/s/XXXXX/exec
+#
+# ALERT_WEBHOOK_URL (recomendado — alertas cuando datos fallan):
+#   Discord:  https://discord.com/api/webhooks/ID/TOKEN
+#   Slack:    https://hooks.slack.com/services/...
+#   ntfy.sh:  https://ntfy.sh/MI_TEMA  (gratis, sin cuenta)
+#
+#   Usado por: fetchWithLLM helper (05-01) y los scrapers Suiza/Costero/Tifon/Exchange.cl (05-02/05-03)
+#   Si no se configura, fetchWithLLM retorna null con console.warn — las fuentes LLM quedan ok:false
+#   NUNCA poner el valor aqui; configurar en Cloudflare Dashboard → Workers → dolaruf-cron → Variables and Secrets
+
+# SECRETOS — NO configurar aqui. Usar Cloudflare Dashboard o wrangler secret put:
+#   wrangler secret put CRON_SECRET
+#   wrangler secret put CMF_API_KEY
+#   wrangler secret put BCCH_USER
+#   wrangler secret put BCCH_PASS
+# Para desarrollo local, copiar .dev.vars.example a .dev.vars (ignorado por git)

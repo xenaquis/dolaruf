@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>Contacto — UF Hoy | dolaruf.cl</title>
+  <meta name="description" content="Contáctanos para reportar errores, hacer sugerencias o consultas sobre los indicadores económicos publicados en UF Hoy.">
+  <meta property="og:title" content="Contacto — UF Hoy">
+  <meta property="og:description" content="¿Detectaste un error o tienes una sugerencia? Escríbenos a través de nuestro formulario de contacto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/contacto">
+  <meta property="og:locale" content="es_CL">
+  <!-- S2b (v1.5 fase 4): noindex — pagina utilitaria (107 palabras), no aporta a busqueda -->
+  <meta name="robots" content="noindex, follow, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/contacto">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contacto — UF Hoy",
+    "description": "Página de contacto de dolaruf.cl. Reporta errores o envía sugerencias sobre los indicadores económicos de Chile.",
+    "url": "https://dolaruf.cl/contacto",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "dolaruf.cl",
+      "url": "https://dolaruf.cl"
+    }
+  }
+  </script>
+  <style>
+    .contact-form { max-width: 600px; }
+    .form-group { margin-bottom: var(--space-5); }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      color: var(--color-text);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: var(--space-3) var(--space-4);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      background: var(--color-surface);
+      color: var(--color-text);
+      font-size: 1rem;
+      font-family: inherit;
+      box-sizing: border-box;
+      transition: border-color 0.15s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(5,150,105,0.15);
+    }
+    .form-group textarea { resize: vertical; min-height: 130px; }
+    .btn-submit {
+      background: var(--color-primary);
+      color: #fff;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: var(--space-3) var(--space-6);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-submit:hover { background: var(--color-primary-dark, #047857); }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> Contacto
+      </nav>
+
+      <h1>Contacto</h1>
+
+      <p>Si tienes dudas, sugerencias o detectas algún error en nuestra información, por favor escríbenos.
+         Valoramos la precisión y la retroalimentación de nuestros usuarios.</p>
+
+      <section class="section">
+        <h2>Formulario de contacto</h2>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="tu@correo.cl" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" required>
+              <option value="" disabled selected>Selecciona un asunto</option>
+              <option value="Error en datos publicados">Error en datos publicados</option>
+              <option value="Sugerencia de mejora">Sugerencia de mejora</option>
+              <option value="Consulta general">Consulta general</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Describe tu consulta o el error detectado con el mayor detalle posible..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar mensaje</button>
+          <p id="form-msg" style="display:none;margin-top:var(--space-4);padding:var(--space-3) var(--space-4);border-radius:var(--radius-md);background:var(--color-success-bg,#d1fae5);color:var(--color-success,#065f46);font-weight:600;"></p>
+        </form>
+        <script>
+        (function() {
+          var form = document.getElementById('contact-form');
+          var msg  = document.getElementById('form-msg');
+          form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (!form.checkValidity()) { form.reportValidity(); return; }
+            var nombre  = document.getElementById('nombre').value.trim();
+            var email   = document.getElementById('email').value.trim();
+            var asunto  = document.getElementById('asunto').value;
+            var mensaje = document.getElementById('mensaje').value.trim();
+            var subject = encodeURIComponent('[dolaruf.cl] ' + asunto);
+            var body    = encodeURIComponent(
+              'Nombre: ' + nombre + '\n' +
+              'Email: '  + email  + '\n' +
+              'Asunto: ' + asunto + '\n\n' +
+              mensaje
+            );
+            var c = ['contacto','dolaruf.cl'].join('@');
+            window.location.href = 'mailto:' + c + '?subject=' + subject + '&body=' + body;
+            msg.textContent = 'Se abrirá tu cliente de correo con el mensaje listo para enviar.';
+            msg.style.display = 'block';
+          });
+        })();
+        </script>
+
+        <p style="margin-top:var(--space-6)">Intentamos responder dentro de 48 horas hábiles.</p>
+      </section>
+
+      <section class="section">
+        <h2>Antes de escribir</h2>
+        <ul>
+          <li>Si los datos del sitio no coinciden con la fuente oficial, indícanos la fuente y el dato
+              correcto para que podamos verificar y corregir.</li>
+          <li>Revisa las <a href="/#faq">preguntas frecuentes</a> por si tu duda ya está resuelta.</li>
+          <li>Para conocer nuestra metodología y fuentes, visita la
+              <a href="/about">página de información</a>.</li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dolar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer>document.addEventListener('DOMContentLoaded', function() { Theme.init(); Ads.init(); Analytics.init('G-XXXXXXXXXX'); });</script>
+
+</body>
+</html>

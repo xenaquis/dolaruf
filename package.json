@@ -1,0 +1,12 @@
+{
+  "name": "dolaruf",
+  "version": "1.7.0",
+  "private": true,
+  "description": "dolaruf.cl — indicadores economicos de Chile y comparador de dolar en tiempo real. Vanilla HTML/CSS/JS + Cloudflare Pages + Workers + KV.",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "generate": "node scripts/generate-pages.js",
+    "dev": "npx wrangler pages dev public --port 8788",
+    "deploy": "npx wrangler pages deploy public"
+  }
+}

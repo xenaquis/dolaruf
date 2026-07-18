@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es-CL" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-adsense-account" content="ca-pub-2859628961076196">
+  <title>Calculadora Reajuste Arriendo Chile 2026 — IPC y UF | dolaruf.cl</title>
+  <meta name="description" content="Calcula cuánto sube tu arriendo según IPC acumulado. También convierte arriendo en UF a pesos. Actualizado con datos del Banco Central de Chile.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, noai, noimageai">
+  <link rel="canonical" href="https://dolaruf.cl/arriendo">
+  <link rel="alternate" hreflang="es-CL" href="https://dolaruf.cl/arriendo">
+  <link rel="alternate" hreflang="es" href="https://dolaruf.cl/arriendo">
+  <link rel="alternate" hreflang="x-default" href="https://dolaruf.cl/">
+  <meta name="keywords" content="calculadora reajuste arriendo chile, reajuste arriendo ipc, arriendo en uf cuanto es en pesos, calculadora arriendo 2026">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dolaruf.cl/arriendo">
+  <meta property="og:title" content="Calculadora Reajuste Arriendo Chile 2026 — IPC y UF">
+  <meta property="og:description" content="Calcula cuánto sube tu arriendo según IPC acumulado. También convierte arriendo en UF a pesos. Actualizado con datos del Banco Central de Chile.">
+  <meta property="og:image" content="https://dolaruf.cl/icons/og-image.png">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="UF Hoy">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#059669">
+  <!-- LCP: fondo del header (CSS background) — precargar en paralelo con el CSS -->
+  <link rel="preload" as="image" href="/img/header-bg.webp" fetchpriority="high" media="(min-width: 641px)">
+  <!-- Datos del indicador: preload paralelo al JS (recorta ~1 RTT del render) -->
+  <link rel="preload" href="/api/data?key=ipc" as="fetch" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/ads.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Calculadora Reajuste Arriendo Chile",
+        "url": "https://dolaruf.cl/arriendo",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "es-CL",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CLP" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://dolaruf.cl/arriendo#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuándo se reajusta el arriendo en Chile?",
+            "acceptedAnswer": { "@type": "Answer", "text": "El arriendo se reajusta según lo que estipule el contrato. La Ley 18.101 no fija fechas, porcentajes ni índices de reajuste para los contratos actuales: depende de lo que acordaron arrendador y arrendatario. Lo más habitual en Chile es pactar un reajuste anual o semestral según el IPC acumulado." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El reajuste es por IPC o por UF?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Depende del contrato. Hay contratos en pesos con cláusula de reajuste IPC y contratos en UF donde el monto fluctúa diariamente. Si el contrato dice reajuste según IPC, usa la primera calculadora. Si está en UF, el valor en pesos cambia cada día." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si el contrato no especifica cómo se reajusta?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Si el contrato no especifica una cláusula de reajuste, el arrendador no puede subir unilateralmente el arriendo durante la vigencia del contrato. La modificación requiere acuerdo de ambas partes. Al renovar el contrato sí puede proponer un nuevo monto." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puede el arrendador subir el arriendo más que el IPC?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí, si el contrato lo permite. La Ley 18.101 no limita el reajuste al IPC — lo que importa es lo que dice el contrato. Si el contrato dice IPC, el reajuste se calcula sobre ese índice. Si no tiene cláusula, el arrendador solo puede subirlo al renovar el contrato, con acuerdo del arrendatario." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué IPC se usa para calcular el reajuste?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Se usa el IPC acumulado entre el mes del último reajuste y el mes anterior al nuevo reajuste. Por ejemplo, si el contrato se reajusta en junio 2026 y el último reajuste fue en junio 2025, se multiplica de forma compuesta el IPC de cada mes intermedio. El INE publica los valores mensuales y la variación acumulada en su sitio oficial." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hay un tope legal al reajuste de arriendo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No existe un tope legal al porcentaje de reajuste en Chile. La Ley 18.101 deja el monto y la forma de reajuste enteramente a lo que pacten las partes en el contrato. Si el contrato dice reajuste según IPC, el techo práctico es el IPC acumulado. Si el contrato no tiene cláusula de reajuste, el arrendador no puede subir el arriendo unilateralmente durante la vigencia del contrato." }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://dolaruf.cl/arriendo#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://dolaruf.cl/" },
+          { "@type": "ListItem", "position": 2, "name": "Reajuste Arriendo", "item": "https://dolaruf.cl/arriendo" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container container--wide">
+      <a href="/" class="site-header__brand">UF Hoy</a>
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="/uf">UF</a>
+        <a href="/dolar">Dólar</a>
+        <a href="/calculadora">Calculadora</a>
+        <a href="/about">Info</a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container container--wide">
+    <div class="ad-slot ad-slot--banner" aria-hidden="true">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1234567890" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    </div>
+  </div>
+
+  <main id="main">
+    <div class="container container--wide">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Inicio</a> <span>&rsaquo;</span> Calculadora Arriendo
+      </nav>
+
+      <h1>Calculadora de Reajuste de Arriendo Chile 2026</h1>
+      <p>Calcula cuánto sube tu arriendo según el IPC acumulado, o convierte tu arriendo en UF a pesos del mes.</p>
+
+      <p id="arriendo-error" style="color:var(--color-down);display:none"></p>
+
+      <!-- Modo 1: IPC -->
+      <section class="section" aria-label="Reajuste arriendo por IPC">
+        <h2>Reajuste por IPC — Arriendo en Pesos</h2>
+        <p style="color:var(--color-text-secondary);font-size:var(--text-sm)">
+          El reajuste depende de lo que estipule tu contrato. Si dice "según IPC", usa esta calculadora.
+          Los montos son referenciales.
+        </p>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="arriendo-monto">Arriendo actual (pesos)</label>
+              <input type="text" id="arriendo-monto" inputmode="decimal" placeholder="Ej: 500.000" autocomplete="off">
+            </div>
+          </div>
+          <div class="input-group" style="margin-top:var(--space-3)">
+            <label for="arriendo-desde-mes">Mes del último reajuste</label>
+            <select id="arriendo-desde-mes" style="width:100%;padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius);background:var(--color-surface);color:var(--color-text);font-size:var(--text-base)">
+              <option value="">Cargando meses...</option>
+            </select>
+          </div>
+          <div id="arriendo-ipc-result" style="margin-top:var(--space-3)" aria-live="polite"></div>
+          <p class="calculator-info" id="arriendo-ipc-hasta" style="font-size:var(--text-xs)"></p>
+          <!-- Cita legal corregida 17-07-2026: el Art. 13 de la Ley 18.101 trata del
+               cumplimiento de resoluciones judiciales (lanzamiento), NO del reajuste de
+               la renta. La ley no fija reajuste para contratos actuales (verificado
+               contra texto vigente en bcn.cl/leychile, idNorma 29526). -->
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">
+            Aviso legal: los montos son referenciales. La Ley 18.101 no fija un reajuste obligatorio ni un índice: la renta se reajusta según lo pactado en el contrato, comúnmente por IPC.
+          </p>
+        </div>
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0987654321" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+      <!-- Modo 2: UF a pesos -->
+      <section class="section" id="arriendo-uf" aria-label="Arriendo en UF a pesos">
+        <h2>Mi Arriendo en UF — ¿Cuánto Pago Hoy?</h2>
+        <p style="color:var(--color-text-secondary);font-size:var(--text-sm)">Si tu contrato está en UF, convierte al valor en pesos de hoy.</p>
+        <div class="card calculator-card">
+          <div class="calculator-row">
+            <div class="input-group">
+              <label for="arriendo-uf-monto">Arriendo en UF</label>
+              <input type="text" id="arriendo-uf-monto" inputmode="decimal" placeholder="Ej: 15" autocomplete="off">
+            </div>
+            <div class="input-group">
+              <label for="arriendo-uf-gc">Gastos comunes mensuales ($) — opcional</label>
+              <input type="text" id="arriendo-uf-gc" inputmode="decimal" placeholder="Ej: 50.000" autocomplete="off">
+            </div>
+          </div>
+          <div id="arriendo-uf-result" style="margin-top:var(--space-3)" aria-live="polite"></div>
+          <p class="calculator-info" id="arriendo-uf-info">UF del día: cargando...</p>
+          <p class="calculator-info" style="font-size:var(--text-xs);opacity:.7">El arriendo se paga al valor UF del día de pago según contrato.</p>
+        </div>
+      </section>
+
+      <!-- Ejemplo paso a paso -->
+      <section class="section" aria-label="Ejemplo calculo reajuste IPC">
+        <h2>¿Cómo se calcula el reajuste de arriendo por IPC paso a paso?</h2>
+        <p>Supón que tu arriendo es de <strong>$500.000</strong> y el IPC acumulado
+           desde el último reajuste es de <strong>4,5%</strong>:</p>
+        <ul>
+          <li><strong>Fórmula:</strong> Arriendo nuevo = Arriendo actual × (1 + IPC/100)</li>
+          <li>$500.000 × (1 + 4,5/100) = $500.000 × 1,045 = <strong>$522.500</strong></li>
+        </ul>
+        <p>Si el contrato usa fórmula multiplicativa (más precisa para períodos largos):
+           (1 + r₁/100) × (1 + r₂/100) × … − 1. La diferencia con la suma simple es
+           inferior al 0,1% para inflación típica.</p>
+        <p style="font-size:var(--text-xs);color:var(--color-text-tertiary)">
+          Nota: los valores del ejemplo son referenciales. Verifica el IPC acumulado exacto
+          usando la calculadora superior o consultando la tabla mensual a continuación.
+        </p>
+      </section>
+
+      <!-- IPC 2026 tabla estática -->
+      <section class="section" aria-label="IPC mensual acumulado 2026">
+        <h2>IPC 2026 — Acumulado mensual</h2>
+        <p style="color:var(--color-text-secondary);font-size:var(--text-sm)">
+          Para calcular el reajuste usa el IPC acumulado desde el mes de tu último reajuste hasta el mes actual.
+        </p>
+        <div class="table-wrapper">
+          <table class="sn-tabla" aria-label="IPC mensual y acumulado 2026">
+            <thead>
+              <tr>
+                <th scope="col">Mes</th>
+                <th scope="col">IPC mensual (%)</th>
+                <th scope="col">IPC acumulado (%)</th>
+              </tr>
+            </thead>
+            <tbody id="ipc-2026-tbody">
+              <!-- INE (boletines oficiales): actualizar cada mes. Verificado 16-jul-2026.
+                   data-mes/data-ipc: arriendo-page.js los lee para extender la calculadora
+                   de reajuste más allá de la serie de la API (mantener sincronizados con
+                   las celdas visibles; el punto decimal en data-ipc, la coma en la celda). -->
+              <tr data-mes="2026-01" data-ipc="0.4"><td>Enero 2026</td><td>0,4</td><td>0,4</td></tr>
+              <tr data-mes="2026-02" data-ipc="0.0"><td>Febrero 2026</td><td>0,0</td><td>0,4</td></tr>
+              <tr data-mes="2026-03" data-ipc="1.0"><td>Marzo 2026</td><td>1,0</td><td>1,4</td></tr>
+              <tr data-mes="2026-04" data-ipc="1.3"><td>Abril 2026</td><td>1,3</td><td>2,7</td></tr>
+              <tr data-mes="2026-05" data-ipc="0.2"><td>Mayo 2026</td><td>0,2</td><td>2,8</td></tr>
+              <tr data-mes="2026-06" data-ipc="0.0"><td>Junio 2026</td><td>0,0</td><td>2,8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:var(--text-xs);color:var(--color-text-tertiary)">
+          Fuente: <a href="https://www.ine.gob.cl" rel="noopener noreferrer" target="_blank">INE — Instituto Nacional de Estadísticas</a>
+          (boletines mensuales; el acumulado es el oficial del INE, calculado sobre el índice).
+          Última actualización de esta tabla: julio de 2026, con el IPC de junio.
+        </p>
+      </section>
+
+      <!-- Marco legal: Ley 18.101 -->
+      <!-- Verificado contra el texto vigente de la Ley 18.101 (bcn.cl/leychile, idNorma 29526)
+           el 17-07-2026: la ley NO regula el reajuste de la renta en contratos actuales (la cita
+           anterior a un "Art. 13" era falsa: ese artículo trata del lanzamiento). El Art. 21 sí es
+           real: pagos/devoluciones en mora se reajustan por variación de la UF. -->
+      <section class="section" aria-label="Marco legal arriendo Chile">
+        <h2>Marco legal: Ley 18.101</h2>
+        <p>En Chile, el contrato de arriendo de inmuebles habitacionales está regido principalmente
+           por la <strong>Ley 18.101</strong> sobre arrendamiento de predios urbanos. Esta ley
+           <strong>no regula el monto de la renta ni su reajuste</strong> en los contratos actuales:
+           la forma y periodicidad del reajuste son las que pacten las partes, porque el contrato
+           legalmente celebrado obliga a ambas (Art. 1545 del Código Civil).</p>
+        <p>No existe un tope legal al reajuste ni una obligación de usar el IPC como índice. El
+           arrendador puede proponer reajustar por IPC, UF u otro mecanismo, siempre que
+           quede estipulado en el contrato; en la práctica lo más común es el IPC acumulado. Si el
+           contrato no contempla cláusula de reajuste, el monto no puede modificarse unilateralmente
+           durante su vigencia. Lo que la Ley 18.101 sí establece (Art. 21) es que, en caso de mora,
+           los pagos o devoluciones entre las partes se reajustan según la variación de la UF.</p>
+        <p>Al momento de renovar o firmar un nuevo contrato, ambas partes pueden negociar libremente
+           el valor y la modalidad de reajuste. Si hay un litigio relacionado con el arriendo,
+           el tribunal competente es el Juzgado de Letras en lo Civil de la comuna correspondiente.
+           Para mayor información, consulta el texto completo de la Ley 18.101 en el sitio del
+           <a href="https://www.bcn.cl/leychile" rel="noopener noreferrer" target="_blank">Congreso Nacional (bcn.cl)</a>.</p>
+      </section>
+
+      <!-- Cross-link a /ipc -->
+      <section class="section" aria-label="Ver IPC histórico">
+        <h2>Consulta el IPC histórico completo</h2>
+        <div class="card" style="max-width:36rem">
+          <p>¿Necesitas el IPC acumulado de un período específico para calcular tu reajuste?
+             Usa nuestra página de IPC con la serie mensual completa y el comparador entre fechas.</p>
+          <a href="/ipc" class="btn btn--primary" style="margin-top:var(--space-3)">
+            Ver IPC histórico y comparador
+          </a>
+          <p style="font-size:var(--text-xs);color:var(--color-text-tertiary);margin-top:var(--space-3);margin-bottom:0">
+            <strong>Nota:</strong> el IPC acumulado correcto se obtiene multiplicando los factores mensuales
+            (fórmula compuesta), no sumándolos. Para períodos cortos (&lt;12 meses) la diferencia es mínima.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <h2>Preguntas Frecuentes sobre el Reajuste de Arriendo</h2>
+
+        <details>
+          <summary><h3>¿Cuándo se reajusta el arriendo en Chile?</h3></summary>
+          <p>El arriendo se reajusta según lo que estipule el contrato. La Ley 18.101 no fija
+             fechas, porcentajes ni índices de reajuste para los contratos actuales: depende de lo
+             que acordaron arrendador y arrendatario. Lo más habitual en Chile es pactar un reajuste
+             anual o semestral según el IPC acumulado.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿El reajuste es por IPC o por UF?</h3></summary>
+          <p>Depende del contrato. Hay contratos en pesos con cláusula de reajuste IPC y contratos
+             en UF donde el monto fluctúa diariamente. Si el contrato dice "reajuste según IPC",
+             usa la primera calculadora. Si está en UF, el valor en pesos cambia cada día.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué pasa si el contrato no especifica cómo se reajusta?</h3></summary>
+          <p>Si el contrato no especifica una cláusula de reajuste, el arrendador no puede subir
+             unilateralmente el arriendo durante la vigencia del contrato. La modificación requiere
+             acuerdo de ambas partes. Al renovar el contrato sí puede proponer un nuevo monto.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Puede el arrendador subir el arriendo más que el IPC?</h3></summary>
+          <p>Sí, si el contrato lo permite. La Ley 18.101 no limita el reajuste al IPC — lo que
+             importa es lo que dice el contrato. Si el contrato dice "IPC", el reajuste se calcula
+             sobre ese índice. Si no tiene cláusula, el arrendador solo puede subirlo al renovar
+             el contrato, con acuerdo del arrendatario.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Qué IPC se usa para calcular el reajuste?</h3></summary>
+          <p>Se usa el IPC acumulado entre el mes del último reajuste y el mes anterior al nuevo reajuste.
+             Por ejemplo, si el contrato se reajusta en junio 2026 y el último reajuste fue en junio 2025,
+             se compone (multiplica) el IPC de cada mes intermedio — no se suman los porcentajes.
+             El INE publica los valores mensuales y la variación acumulada en su sitio oficial.
+             Nuestra <a href="/ipc">página de IPC</a> muestra la serie histórica y un comparador entre fechas.</p>
+        </details>
+
+        <details>
+          <summary><h3>¿Hay un tope legal al reajuste de arriendo?</h3></summary>
+          <p>No existe un tope legal al porcentaje de reajuste en Chile. La Ley 18.101 deja el
+             monto y la forma de reajuste enteramente a lo que pacten las partes en el contrato.
+             Si el contrato dice "reajuste según IPC", el techo práctico es el IPC acumulado.
+             Si el contrato no tiene cláusula de reajuste, el arrendador no puede subir el arriendo
+             unilateralmente durante la vigencia del contrato.</p>
+        </details>
+
+      </section>
+
+      <div class="ad-slot ad-slot--rect" aria-hidden="true">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1122334455" data-ad-format="rectangle" data-full-width-responsive="true"></ins>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <ul class="site-footer__links">
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/uf">UF</a></li>
+        <li><a href="/utm">UTM</a></li>
+        <li><a href="/dolar">Dólar</a></li>
+        <li><a href="/euro">Euro</a></li>
+        <li><a href="/ipc">IPC</a></li>
+        <li><a href="/calculadora">Calculadora</a></li>
+        <li><a href="/hipotecas">Hipotecas</a></li>
+        <li><a href="/sueldo-neto">Sueldo Líquido</a></li>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/quienes-somos">Quiénes Somos</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
+        <li><a href="https://las40horas.cl" rel="noopener">Calcula tu finiquito</a></li>
+      </ul>
+      <p class="site-footer__copy">&copy; 2026 UF Hoy</p>
+      <p class="site-footer__source">Fuente: <a href="https://mindicador.cl" rel="noopener">mindicador.cl</a> &mdash; INE / Banco Central de Chile</p>
+    </div>
+  </footer>
+
+  <script defer src="/js/theme.js"></script>
+  <script defer src="/js/api.js"></script>
+  <script defer src="/js/ads.js"></script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/fmt.js"></script>
+  <script defer src="/js/insights.js"></script>
+  <script defer src="/js/arriendo-page.js"></script>
+
+</body>
+</html>
